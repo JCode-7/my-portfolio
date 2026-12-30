@@ -1,12 +1,13 @@
 const config = require('./src/config');
 
 module.exports = {
+  pathPrefix: '/my-portfolio',
   siteMetadata: {
     title: 'Jessie Jackson Sidho | Software Developer',
     description:
       'Jessie Jackson Sidho is a software engineer who specializes in building (and occasionally designing) exceptional digital experiences.',
-    siteUrl: 'https://jessiejackson.com', // No trailing slash allowed!
-    image: '/og.png', // Path to your image you placed in the 'static' folder
+    siteUrl: 'https://jcode-7.github.io', // No trailing slash allowed!
+    image: '/og.png',
   },
   plugins: [
     `gatsby-plugin-react-helmet`,
@@ -18,13 +19,14 @@ module.exports = {
       resolve: `gatsby-plugin-sitemap`,
       options: {
         output: `/`,
+        resolveSiteUrl: () => 'https://jcode-7.github.io/my-portfolio/',
       },
     },
     {
       resolve: `gatsby-plugin-robots-txt`,
       options: {
-        host: 'https://jessiejackson.com',
-        sitemap: 'https://jessiejackson.com/sitemap-index.xml',
+        host: 'https://jcode-7.github.io',
+        sitemap: 'https://jcode-7.github.io/my-portfolio/sitemap-index.xml',
       },
     },
     {

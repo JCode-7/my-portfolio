@@ -75,20 +75,13 @@ Yes, you can fork this repo. Please give me proper credit by linking back to [br
 
 ## Deploying to GitHub Pages
 
-The workflow in `.github/workflows/deploy.yml` builds and deploys the site when changes reach `main`.
+The workflow in `.github/workflows/gatsby.yml` builds and deploys the site when changes reach `main`.
 
-1. In the repository's **Settings → Pages**, choose **GitHub Actions** as the build and deployment source.
-2. Configure the domain `jessiejackson.com` with your DNS provider. Point the apex (`@`) to GitHub Pages using these A records:
-
-   - `185.199.108.153`
-   - `185.199.109.153`
-   - `185.199.110.153`
-   - `185.199.111.153`
-
-   Replace conflicting apex A/AAAA records only if they are not needed by another service; keep unrelated records such as MX and TXT records.
-
-3. In **Settings → Pages**, set `jessiejackson.com` as the custom domain and enable HTTPS when available.
-4. Merge or push changes to `main` to trigger deployment. Once the site is live, its sitemap is available at `https://jessiejackson.com/sitemap-index.xml`. Search engines may take time to crawl and index it; submit the sitemap through their webmaster tools to help discovery.
+The deployment is published at `https://jcode-7.github.io/my-portfolio/`.
+In the repository's **Settings → Pages**, choose **GitHub Actions** as the build and deployment source.
+Push changes to `main` to trigger a deployment. Once live, the sitemap is available at
+`https://jcode-7.github.io/my-portfolio/sitemap-index.xml`. Search engines may take time to crawl and
+index it; submit the sitemap through their webmaster tools to help discovery.
 
 ## 🎨 Color Reference
 
