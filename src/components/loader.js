@@ -29,7 +29,11 @@ const StyledLoader = styled.div`
       margin: 0 auto;
       fill: none;
       user-select: none;
-      #B {
+      #loader-logo {
+        width: 100%;
+        height: 100%;
+      }
+      .logo-monogram {
         opacity: 0;
       }
     }
@@ -46,20 +50,20 @@ const Loader = ({ finishLoading }) => {
 
     loader
       .add({
-        targets: '#logo path',
+        targets: '#loader-logo .logo-frame',
         delay: 300,
         duration: 1500,
         easing: 'easeInOutQuart',
         strokeDashoffset: [anime.setDashoffset, 0],
       })
       .add({
-        targets: '#logo #B',
+        targets: '#loader-logo .logo-monogram',
         duration: 700,
         easing: 'easeInOutQuart',
         opacity: 1,
       })
       .add({
-        targets: '#logo',
+        targets: '#loader-logo',
         delay: 500,
         duration: 300,
         easing: 'easeInOutQuart',

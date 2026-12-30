@@ -1,8 +1,8 @@
 import { css } from 'styled-components';
 
 const prismColors = {
-  bg: `#112340`,
-  lineHighlight: `#1d2d50`,
+  bg: `#111f33`,
+  lineHighlight: `#1d3048`,
   blue: `#5ccfe6`,
   purple: `#c3a6ff`,
   green: `#bae67e`,
@@ -93,7 +93,7 @@ const PrismStyles = css`
 
   /* Language badges */
   .gatsby-highlight pre[class*='language-']::before {
-    background: var(--lightest-navy);
+    background: var(--light-navy);
     color: var(--white);
     font-size: var(--fz-xxs);
     font-family: var(--font-mono);

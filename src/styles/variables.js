@@ -2,20 +2,23 @@ import { css } from 'styled-components';
 
 const variables = css`
   :root {
-    --dark-navy: #020c1b;
-    --navy: #0a192f;
-    --light-navy: #112240;
-    --lightest-navy: #233554;
-    --navy-shadow: rgba(2, 12, 27, 0.7);
+    --dark-navy: #0b1424;
+    --navy: #0b1424;
+    --light-navy: #111f33;
+    --lightest-navy: #1d3048;
+    --navy-shadow: rgba(11, 20, 36, 0.7);
     --dark-slate: #495670;
     --slate: #8892b0;
-    --light-slate: #a8b2d1;
-    --lightest-slate: #ccd6f6;
-    --white: #e6f1ff;
-    --green: #64ffda;
-    --green-tint: rgba(100, 255, 218, 0.1);
+    --light-slate: #e6edf7;
+    --lightest-slate: #e6edf7;
+    --white: #e6edf7;
+    --main-text: #e6edf7;
+    --green: #5eead4;
+    --green-tint: rgba(94, 234, 212, 0.1);
+    --teal: #5eead4;
+    --ice-blue: #7dd3fc;
     --pink: #f57dff;
-    --blue: #57cbff;
+    --blue: #7dd3fc;
 
     --font-sans: 'Calibre', 'Inter', 'San Francisco', 'SF Pro Text', -apple-system, system-ui,
       sans-serif;
