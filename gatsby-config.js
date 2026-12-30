@@ -14,8 +14,19 @@ module.exports = {
     `gatsby-plugin-image`,
     `gatsby-plugin-sharp`,
     `gatsby-transformer-sharp`,
-    `gatsby-plugin-sitemap`,
-    `gatsby-plugin-robots-txt`,
+    {
+      resolve: `gatsby-plugin-sitemap`,
+      options: {
+        output: `/`,
+      },
+    },
+    {
+      resolve: `gatsby-plugin-robots-txt`,
+      options: {
+        host: 'https://jessiejackson.com',
+        sitemap: 'https://jessiejackson.com/sitemap-index.xml',
+      },
+    },
     {
       resolve: `gatsby-plugin-manifest`,
       options: {
